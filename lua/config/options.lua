@@ -19,3 +19,4 @@ vim.opt.termguicolors = true
 vim.opt.cinoptions = ":0 g0"
 vim.opt.list = true 
 vim.opt.listchars = "tab:··,lead:·"
+vim.opt.fillchars = { eob = " " }
