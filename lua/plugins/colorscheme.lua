@@ -1,21 +1,3 @@
--- return {
---     "catppuccin/nvim",
---     name = "catppuccin",
---     lazy = false,
---     priority = 1000,
---     opts = {
---         flavour = "mocha",
---         color_overrides={
---             mocha = {
---                 base="#1F1F29",
---             },
---         },
---     },
---     config = function(_,opts)
---         require("catppuccin").setup(opts)
---         vim.cmd.colorschem("catppuccin")
---     end,
--- }
 return {
     "rebelot/kanagawa.nvim",
     name="kanagawa",
@@ -30,7 +12,11 @@ return {
                     }
                 }
             }
-        }
+        },
+        overrides = function(colors)
+            return {
+                Whitespace = {fg = "#353546"},
+            }
     },
     config = function(_,opts)
         require("kanagawa").setup(opts)
