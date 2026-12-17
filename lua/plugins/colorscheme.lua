@@ -15,12 +15,16 @@ return {
         },
         overrides = function(colors)
             return {
-                Whitespace = {fg = "#353546"},
+                Whitespace = {fg = colors.palette.sumiInk3},
+                Comment = {
+                    fg = colors.theme.syn.comment,
+                },
             }
+        end
     },
     config = function(_,opts)
         require("kanagawa").setup(opts)
         vim.cmd.colorscheme("kanagawa")
-        vim.api.nvim_set_hl(0,"Whitespace",{fg='#353546'})
+        -- vim.api.nvim_set_hl(0,"Whitespace",{fg='#353546'})
     end
 }
