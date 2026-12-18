@@ -22,6 +22,11 @@ return {
                 })
             end,
             desc = "Toggle file explorer",
+        },
+        {
+            "<leader>e",
+            "<cmd>Neotree focus<CR>",
+            desc = "Focus neo-tree",
         }
     },
 
